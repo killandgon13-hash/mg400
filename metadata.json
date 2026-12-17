@@ -1,0 +1,6 @@
+{
+  "name": "MG-400 QuickTone Companion",
+  "description": "NUX MG-400 guitar multi-effects editor, offline stem splitter, and USB audio recording workstation.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
